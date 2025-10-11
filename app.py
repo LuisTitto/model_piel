@@ -1,9 +1,11 @@
 from flask import Flask, request, jsonify
-from keras.models import load_model
-from keras.utils import img_to_array
+from tensorflow.keras.models import load_model
+from tensorflow.keras.utils import img_to_array
 from PIL import Image
 import numpy as np
 import os
+os.environ['CUDA_VISIBLE_DEVICES'] = '-1'
+
 
 app = Flask(__name__)
 
